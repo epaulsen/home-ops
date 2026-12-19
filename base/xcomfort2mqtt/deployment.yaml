@@ -20,7 +20,7 @@ spec:
         runAsGroup: 1654
       containers:
         - name: xcomfort2mqtt
-          image: epaulsen/xcomfort2mqtt:1.0.1
+          image: epaulsen/xcomfort2mqtt:1.0.2
           securityContext:
             allowPrivilegeEscalation: false
             capabilities:
