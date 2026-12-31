@@ -1,6 +1,6 @@
 # xComfort2MQTT
 
-Runs [`epaulsen/xcomfort2mqtt:1.0.2`](https://hub.docker.com/r/epaulsen/xcomfort2mqtt/tags?name=1.0.2)
+Runs [`epaulsen/xcomfort2mqtt:1.0.3`](https://hub.docker.com/r/epaulsen/xcomfort2mqtt/tags?name=1.0.3)
 from [`epaulsen/xcomfort-dotnet`](https://github.com/epaulsen/xcomfort-dotnet).
 Argo CD manages `overlays/nuc-prod/xcomfort2mqtt` through the
 `home-ops-xcomfort2mqtt` Application. It connects to the existing `mqtt:1883`
